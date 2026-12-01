@@ -162,11 +162,11 @@ Halaman Login juga menyediakan tombol **Quick Fill Demo Account** untuk memperce
 
 | Role | Username | Password | Deskripsi Akses |
 | :--- | :--- | :--- | :--- |
-| **HR_FINANCE** | `hr_admin` | `admin123` | Dashboard ringkasan per kategori, data saldo & export Excel, distribusi voucher (single/massal), import `.xlsx` 3 sheet, audit log, & cut-off reset tahunan |
-| **MERCHANT** | `kasir_upj` | `kasir123` | Portal kasir UPJ: pencarian pegawai, cek saldo bersih aktif, input transaksi belanja, & cetak struk |
-| **EMPLOYEE** | `setyo_mastuti` | `pegawai123` | Portal pegawai (`SETYO MASTUTI, S.Pd.`): cek saldo aktif, potongan pajak 25%, riwayat belanja, & arsip saldo hangus tahun 2024–2025 |
-| **EMPLOYEE** | `nursetyoadi` | `pegawai123` | Portal pegawai kategori `PPPK PW` (`NURSETYOADI SETYATINIKA`) |
-| **EMPLOYEE** | `rosiatima` | `pegawai123` | Portal pegawai kategori `NON ASN` (`ROSIATIMA,S.Pd`) |
+| **HR_FINANCE** | `hr_admin` | `admin123-4` | Dashboard ringkasan per kategori, data saldo & export Excel, distribusi voucher (single/massal), import `.xlsx` 3 sheet, audit log, & cut-off reset tahunan |
+| **MERCHANT** | `kasir_upj` | `kasir123-4` | Portal kasir UPJ: pencarian pegawai, cek saldo bersih aktif, input transaksi belanja, & cetak struk |
+| **EMPLOYEE** | `setyo_mastuti` | `pegawai123-4` | Portal pegawai (`SETYO MASTUTI, S.Pd.`): cek saldo aktif, potongan pajak 25%, riwayat belanja, & arsip saldo hangus tahun 2024–2025 |
+| **EMPLOYEE** | `nursetyoadi` | `pegawai123-4` | Portal pegawai kategori `PPPK PW` (`NURSETYOADI SETYATINIKA`) |
+| **EMPLOYEE** | `rosiatima` | `pegawai123-4` | Portal pegawai kategori `NON ASN` (`ROSIATIMA,S.Pd`) |
 
 ---
 
