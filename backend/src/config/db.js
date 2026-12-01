@@ -18,7 +18,7 @@ function buildPoolConfig() {
   return {
     host: process.env.DB_HOST || 'localhost',
     port: Number(process.env.DB_PORT || 5432),
-    database: process.env.DB_NAME || 'voucher_db',
+    database: process.env.DB_NAME || 'db_voucher',
     user: process.env.DB_USER || 'postgres',
     password: process.env.DB_PASSWORD || 'postgres',
     max: Number(process.env.DB_POOL_MAX || 15),
